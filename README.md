@@ -3,7 +3,7 @@
 <img src="assets/banner-harbor.svg" width="100%" alt="Emna Ben Othman, AI engineering student at ESPRIT" />
 
 <p>
-<a href="https://linkedin.com/in/emna-benothman"><img src="https://img.shields.io/badge/LinkedIn-emna--benothman-4fd8e8?style=flat-square&labelColor=0c1730" alt="LinkedIn" /></a>
+<a href="https://linkedin.com/in/emna-benothman-7b995232b/"><img src="https://img.shields.io/badge/LinkedIn-emna--benothman-4fd8e8?style=flat-square&labelColor=0c1730" alt="LinkedIn" /></a>
 <a href="mailto:emna.benothman@esprit.tn"><img src="https://img.shields.io/badge/Email-emna.benothman%40esprit.tn-4fd8e8?style=flat-square&labelColor=0c1730&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://img.shields.io/badge/Open%20to-AI%20%26%20data%20internships-ff7a7a?style=flat-square&labelColor=0c1730" alt="Open to AI and data internships" />
 </p>
