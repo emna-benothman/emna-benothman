@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Emna Ben Othman, AI engineering student at ESPRIT" />
+<img src="assets/banner-harbor.svg" width="100%" alt="Emna Ben Othman, AI engineering student at ESPRIT" />
 
 <p>
 <a href="https://linkedin.com/in/emna-benothman"><img src="https://img.shields.io/badge/LinkedIn-emna--benothman-4fd8e8?style=flat-square&labelColor=0c1730" alt="LinkedIn" /></a>
